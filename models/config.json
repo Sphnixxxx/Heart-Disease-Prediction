@@ -1,0 +1,26 @@
+{
+    "best_model": "Random Forest",
+    "roc_auc": 0.9995894909688013,
+    "f1": 0.9829059829059829,
+    "features": {
+        "continuous": [
+            "age",
+            "restingBP",
+            "serumcholestrol",
+            "maxheartrate",
+            "oldpeak",
+            "noofmajorvessels"
+        ],
+        "binary": [
+            "gender",
+            "fastingbloodsugar",
+            "exerciseangia"
+        ],
+        "categorical": [
+            "chestpain",
+            "restingrelectro",
+            "slope"
+        ]
+    },
+    "random_state": 42
+}
